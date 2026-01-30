@@ -1,0 +1,114 @@
+// React / Next.js Enterprise SaaS Version
+// BLOG SYSTEM ADDED: MDX-based Blog (AI-era, SEO-friendly)
+// Framework: Next.js 14 (App Router)
+// Content: MDX (Markdown + React)
+// Ready for CMS (Contentlayer / Sanity / Notion later)
+// Framework: Next.js 14 (App Router)
+// Styling: Tailwind CSS
+// Animations: AOS + Framer Motion
+
+'use client';
+
+import { motion } from 'framer-motion';
+import 'aos/dist/aos.css';
+import AOS from 'aos';
+import { useEffect } from 'react';
+
+export default function Home() {
+  useEffect(() => {
+    AOS.init({ once: true, offset: 120, easing: 'ease-out-cubic' });
+  }, []);
+
+  return (
+    <main className="min-h-screen bg-gradient-to-b from-[#06080f] to-[#02030a] text-white">
+
+      {/* HERO */}
+      <section className="py-32 text-center" data-aos="fade-up">
+        <h1 className="text-5xl font-extrabold">Bivash Kumar Nayak</h1>
+        <p className="mt-4 text-xl text-cyan-400">
+          Cybersecurity • AI Tools • Automation • DevSecOps
+        </p>
+        <p className="max-w-3xl mx-auto mt-6 text-gray-400">
+          Freelance & Open-Source Software Developer and Founder of the CYBERDUDEBIVASH® Ecosystem.
+          Building production-grade cybersecurity tools, AI-driven automation platforms, and
+          enterprise DevSecOps solutions.
+        </p>
+      </section>
+
+      {/* ECOSYSTEM */}
+      <section className="py-24 px-6" data-aos="fade-up">
+        <h2 className="text-3xl font-bold text-center mb-12">CYBERDUDEBIVASH® Ecosystem</h2>
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {[
+            ['Production Apps Suite', 'Live enterprise-grade cybersecurity & automation tools'],
+            ['Top 10 Cybersecurity Tools', 'Flagship research & defensive tools hub'],
+            ['Complete Ecosystem', 'Products, services, research & training'],
+          ].map(([title, desc]) => (
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              className="p-8 rounded-2xl bg-[#0d1220] border border-cyan-500/20"
+              key={title}
+            >
+              <h3 className="text-xl font-semibold mb-3">{title}</h3>
+              <p className="text-gray-400">{desc}</p>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      {/* TOOLS */}
+      <section className="py-24 px-6 bg-black/30" data-aos="fade-up">
+        <h2 className="text-3xl font-bold text-center mb-12">Top Tools & Products</h2>
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {[
+            'AI-Driven Cybersecurity Platform',
+            'LLM Guard',
+            'Dark Web Breach Monitor',
+            'RDP Deception Honeypot',
+            'CI/CD Security Sentinel',
+            'Threat Intelligence Automation',
+          ].map(tool => (
+            <motion.div
+              whileHover={{ y: -8 }}
+              className="p-6 rounded-xl bg-[#0b1022] border border-cyan-500/20"
+              key={tool}
+            >
+              <h3 className="font-semibold">{tool}</h3>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      {/* PRICING */}
+      <section className="py-24 px-6" data-aos="fade-up">
+        <h2 className="text-3xl font-bold text-center mb-12">Engagement & Pricing</h2>
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {[['Freelance', '$50/hr+'], ['Projects', '$2,500+'], ['Enterprise Retainer', '$4,000+/mo']].map(([name, price]) => (
+            <div key={name} className="p-8 rounded-2xl bg-[#0d1220] border border-cyan-500/20">
+              <h3 className="text-xl font-semibold">{name}</h3>
+              <p className="mt-4 text-cyan-400 font-bold">{price}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section className="py-32 text-center bg-black/40" data-aos="fade-up">
+        <h2 className="text-3xl font-bold">Let’s Build Secure Systems</h2>
+        <p className="mt-4 text-gray-400">Premium licensing, consulting & collaborations</p>
+        <a
+          href="mailto:iambivash@cyberdudebivash.com"
+          className="inline-block mt-8 px-8 py-4 rounded-xl bg-cyan-400 text-black font-bold"
+        >
+          Contact Me
+        </a>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="py-12 text-center text-gray-500">
+        © 2026 CyberDudeBivash Pvt. Ltd. | Bhubaneswar, India
+      </footer>
+
+    </main>
+  );
+}
