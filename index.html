@@ -1,114 +1,129 @@
-// React / Next.js Enterprise SaaS Version
-// BLOG SYSTEM ADDED: MDX-based Blog (AI-era, SEO-friendly)
-// Framework: Next.js 14 (App Router)
-// Content: MDX (Markdown + React)
-// Ready for CMS (Contentlayer / Sanity / Notion later)
-// Framework: Next.js 14 (App Router)
-// Styling: Tailwind CSS
-// Animations: AOS + Framer Motion
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bivash Kumar Nayak | Cybersecurity & AI Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Bivash Kumar Nayak – Cybersecurity, AI Automation, DevSecOps, Founder of CYBERDUDEBIVASH®" />
 
-'use client';
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 
-import { motion } from 'framer-motion';
-import 'aos/dist/aos.css';
-import AOS from 'aos';
-import { useEffect } from 'react';
+  <style>
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: linear-gradient(180deg, #06080f, #02030a);
+      color: #e5e7eb;
+    }
+    section { padding: 80px 20px; }
+    h1, h2, h3 { color: #fff; }
+    .container { max-width: 1100px; margin: auto; }
+    .grid { display: grid; gap: 24px; }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card {
+      background: #0d1220;
+      border: 1px solid rgba(34,211,238,.2);
+      border-radius: 16px;
+      padding: 24px;
+      transition: transform .3s;
+    }
+    .card:hover { transform: translateY(-6px); }
+    .cta {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: #22d3ee;
+      color: #000;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    footer {
+      padding: 40px;
+      text-align: center;
+      color: #9ca3af;
+    }
+  </style>
+</head>
 
-export default function Home() {
-  useEffect(() => {
-    AOS.init({ once: true, offset: 120, easing: 'ease-out-cubic' });
-  }, []);
+<body>
 
-  return (
-    <main className="min-h-screen bg-gradient-to-b from-[#06080f] to-[#02030a] text-white">
+<!-- HERO -->
+<section data-aos="fade-up">
+  <div class="container" style="text-align:center">
+    <h1>Bivash Kumar Nayak</h1>
+    <p style="color:#22d3ee">Cybersecurity • AI Tools • Automation • DevSecOps</p>
+    <p>
+      Freelance & Open-Source Software Developer and Founder of
+      <strong>CYBERDUDEBIVASH®</strong>.  
+      Building production-grade cybersecurity tools, AI-driven automation platforms,
+      and enterprise DevSecOps solutions.
+    </p>
+  </div>
+</section>
 
-      {/* HERO */}
-      <section className="py-32 text-center" data-aos="fade-up">
-        <h1 className="text-5xl font-extrabold">Bivash Kumar Nayak</h1>
-        <p className="mt-4 text-xl text-cyan-400">
-          Cybersecurity • AI Tools • Automation • DevSecOps
-        </p>
-        <p className="max-w-3xl mx-auto mt-6 text-gray-400">
-          Freelance & Open-Source Software Developer and Founder of the CYBERDUDEBIVASH® Ecosystem.
-          Building production-grade cybersecurity tools, AI-driven automation platforms, and
-          enterprise DevSecOps solutions.
-        </p>
-      </section>
+<!-- ECOSYSTEM -->
+<section data-aos="fade-up">
+  <div class="container">
+    <h2>CYBERDUDEBIVASH® Ecosystem</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Production Apps Suite</h3>
+        <p>Live enterprise-grade cybersecurity & automation tools</p>
+      </div>
+      <div class="card">
+        <h3>Top 10 Cybersecurity Tools</h3>
+        <p>Flagship research & defensive tools hub</p>
+      </div>
+      <div class="card">
+        <h3>Complete Ecosystem</h3>
+        <p>Products, services, research & training</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-      {/* ECOSYSTEM */}
-      <section className="py-24 px-6" data-aos="fade-up">
-        <h2 className="text-3xl font-bold text-center mb-12">CYBERDUDEBIVASH® Ecosystem</h2>
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {[
-            ['Production Apps Suite', 'Live enterprise-grade cybersecurity & automation tools'],
-            ['Top 10 Cybersecurity Tools', 'Flagship research & defensive tools hub'],
-            ['Complete Ecosystem', 'Products, services, research & training'],
-          ].map(([title, desc]) => (
-            <motion.div
-              whileHover={{ scale: 1.05 }}
-              className="p-8 rounded-2xl bg-[#0d1220] border border-cyan-500/20"
-              key={title}
-            >
-              <h3 className="text-xl font-semibold mb-3">{title}</h3>
-              <p className="text-gray-400">{desc}</p>
-            </motion.div>
-          ))}
-        </div>
-      </section>
+<!-- TOOLS -->
+<section data-aos="fade-up">
+  <div class="container">
+    <h2>Top Tools & Products</h2>
+    <div class="grid grid-3">
+      <div class="card">AI-Driven Cybersecurity Platform</div>
+      <div class="card">LLM Guard</div>
+      <div class="card">Dark Web Breach Monitor</div>
+      <div class="card">RDP Deception Honeypot</div>
+      <div class="card">CI/CD Security Sentinel</div>
+      <div class="card">Threat Intelligence Automation</div>
+    </div>
+  </div>
+</section>
 
-      {/* TOOLS */}
-      <section className="py-24 px-6 bg-black/30" data-aos="fade-up">
-        <h2 className="text-3xl font-bold text-center mb-12">Top Tools & Products</h2>
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {[
-            'AI-Driven Cybersecurity Platform',
-            'LLM Guard',
-            'Dark Web Breach Monitor',
-            'RDP Deception Honeypot',
-            'CI/CD Security Sentinel',
-            'Threat Intelligence Automation',
-          ].map(tool => (
-            <motion.div
-              whileHover={{ y: -8 }}
-              className="p-6 rounded-xl bg-[#0b1022] border border-cyan-500/20"
-              key={tool}
-            >
-              <h3 className="font-semibold">{tool}</h3>
-            </motion.div>
-          ))}
-        </div>
-      </section>
+<!-- PRICING -->
+<section data-aos="fade-up">
+  <div class="container">
+    <h2>Engagement & Pricing</h2>
+    <div class="grid grid-3">
+      <div class="card"><h3>Freelance</h3><p>$50/hr+</p></div>
+      <div class="card"><h3>Projects</h3><p>$2,500+</p></div>
+      <div class="card"><h3>Enterprise Retainer</h3><p>$4,000+/month</p></div>
+    </div>
+  </div>
+</section>
 
-      {/* PRICING */}
-      <section className="py-24 px-6" data-aos="fade-up">
-        <h2 className="text-3xl font-bold text-center mb-12">Engagement & Pricing</h2>
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {[['Freelance', '$50/hr+'], ['Projects', '$2,500+'], ['Enterprise Retainer', '$4,000+/mo']].map(([name, price]) => (
-            <div key={name} className="p-8 rounded-2xl bg-[#0d1220] border border-cyan-500/20">
-              <h3 className="text-xl font-semibold">{name}</h3>
-              <p className="mt-4 text-cyan-400 font-bold">{price}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+<!-- CONTACT -->
+<section data-aos="fade-up" style="text-align:center">
+  <h2>Let’s Build Secure Systems</h2>
+  <p>Premium licensing, consulting & collaborations</p>
+  <a class="cta" href="mailto:iambivash@cyberdudebivash.com">Contact Me</a>
+</section>
 
-      {/* CONTACT */}
-      <section className="py-32 text-center bg-black/40" data-aos="fade-up">
-        <h2 className="text-3xl font-bold">Let’s Build Secure Systems</h2>
-        <p className="mt-4 text-gray-400">Premium licensing, consulting & collaborations</p>
-        <a
-          href="mailto:iambivash@cyberdudebivash.com"
-          className="inline-block mt-8 px-8 py-4 rounded-xl bg-cyan-400 text-black font-bold"
-        >
-          Contact Me
-        </a>
-      </section>
+<footer>
+  © 2026 CyberDudeBivash Pvt. Ltd. | Bhubaneswar, India
+</footer>
 
-      {/* FOOTER */}
-      <footer className="py-12 text-center text-gray-500">
-        © 2026 CyberDudeBivash Pvt. Ltd. | Bhubaneswar, India
-      </footer>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init({ once:true, offset:120 });</script>
 
-    </main>
-  );
-}
+</body>
+</html>
